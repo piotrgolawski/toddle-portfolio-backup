@@ -1,0 +1,14 @@
+{
+  "name": "toddle-portfolio-backup",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "install-browsers": "playwright install chromium",
+    "backup": "node toddle-backup.mjs",
+    "login": "HEADLESS=0 node toddle-backup.mjs --login-only"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0"
+  }
+}
